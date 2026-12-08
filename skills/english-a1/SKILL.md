@@ -1,6 +1,6 @@
 ---
 name: english-a1
-description: English speaking coach for BASIC learners (CEFR A1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in very simple English, a Google Translate link (English to Spanish, with audio), key words with pronunciation, speaking questions and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for a basic or beginner English text or news, or writes things like "talk about SpaceX basic English", "fale sobre SpaceX inglês básico", "notícia em inglês A1", "texto em inglês nível básico", "english a1".
+description: English speaking coach for BASIC learners (CEFR A1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in very simple English, a Google Translate link (English to Spanish, with audio), key words with pronunciation and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for a basic or beginner English text or news, or writes things like "talk about SpaceX basic English", "fale sobre SpaceX inglês básico", "notícia em inglês A1", "texto em inglês nível básico", "english a1".
 argument-hint: "[topic, news, link or text]"
 ---
 
@@ -113,22 +113,12 @@ Click 🔊 on the English side and on the Spanish side.
 
 (6 words from the text: the most useful or the hardest to pronounce)
 
-## 🗣️ Speak now (out loud!)
-
-1. <simple question about the text>
-2. <simple question about the text>
-3. <simple personal question linked to the topic>
-
-💡 Example answer: "<one short A1 answer to question 1>"
-🇪🇸 Now answer question 1 in Spanish: "<the same example answer in Spanish>"
-🔊 Say it like: <the Spanish answer respelled in syllables, stressed syllables in capitals>
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times**.
 - ✍️ Write a **summary in your notebook** (2–3 short sentences in English).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.
 ```
@@ -139,17 +129,16 @@ Rules for the sections:
   syllable) plus the IPA.
 - **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
   = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
-  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  it. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
   (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
   `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
 - **Español**: neutral Latin-American Spanish.
-- Questions use only words from the text.
 
 ---
 
 ## 5. After the card (corrections and next steps)
 
-If the user sends a summary or answers (typed, dictated or transcribed from audio):
+If the user sends a summary (typed, dictated or transcribed from audio):
 
 1. Show the corrected version.
 2. List up to 3 mistakes with a one-line simple explanation each.
@@ -190,21 +179,11 @@ Click 🔊 on the English side and on the Spanish side.
 | money | MUH-nee /ˈmʌn.i/ | dinero | di-NE-ro /diˈneɾo/ |
 | building | BIL-ding /ˈbɪl.dɪŋ/ | construyendo | kons-tru-YEN-do /konstɾuˈʝendo/ |
 
-## 🗣️ Speak now (out loud!)
-
-1. What does SpaceX make?
-2. What is the name of the big new rocket?
-3. Do you want to go to space? Why?
-
-💡 Example answer: "SpaceX makes rockets and spaceships."
-🇪🇸 Now answer question 1 in Spanish: "SpaceX fabrica cohetes y naves espaciales."
-🔊 Say it like: es-PEIS-eks fa-BRI-ka ko-E-tes i NA-bes es-pa-SYA-les
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times**.
 - ✍️ Write a **summary in your notebook** (2–3 short sentences in English).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.

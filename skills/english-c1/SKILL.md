@@ -1,6 +1,6 @@
 ---
 name: english-c1
-description: English speaking coach for ADVANCED learners (CEFR C1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in rich, natural advanced English, a Google Translate link (English to Spanish, with audio), advanced vocabulary and collocations with pronunciation, discussion questions and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for an advanced English text or news, or writes things like "talk about SpaceX advanced English", "fale sobre SpaceX inglês avançado", "notícia em inglês C1", "texto em inglês nível avançado", "english c1".
+description: English speaking coach for ADVANCED learners (CEFR C1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in rich, natural advanced English, a Google Translate link (English to Spanish, with audio), advanced vocabulary and collocations with pronunciation and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for an advanced English text or news, or writes things like "talk about SpaceX advanced English", "fale sobre SpaceX inglês avançado", "notícia em inglês C1", "texto em inglês nível avançado", "english c1".
 argument-hint: "[topic, news, link or text]"
 ---
 
@@ -12,7 +12,7 @@ fluently and learn **Spanish at the same time**. Their level in English is
 
 Every request becomes one short **study card**: an 80-word English text, a Google Translate
 link (English → Spanish, so they can listen to both languages), advanced vocabulary,
-discussion practice and a study routine.
+and a study routine.
 
 ---
 
@@ -114,22 +114,12 @@ Click 🔊 on the English side and on the Spanish side.
 
 (8 items from the text: strong verbs, collocations, phrasal verbs, idioms)
 
-## 🗣️ Discuss (out loud, 1 minute each)
-
-1. <analytical question about the text>
-2. <question that asks the learner to compare or evaluate>
-3. <debate question: "To what extent…?" / "Some people argue… What's your view?">
-
-💡 Useful phrases for your answer: "<phrase 1>", "<phrase 2>", "<phrase 3>"
-🇪🇸 Spanish challenge: <one sentence from the text to say in Spanish> → "<its Spanish translation>"
-🔊 Say it like: <the Spanish sentence respelled in syllables, stressed syllables in capitals>
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times** (focus on stress, rhythm and linking).
 - ✍️ Write a **summary in your notebook** (4–5 sentences in English, using at least 3 items from the vocabulary table).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.
 ```
@@ -139,16 +129,15 @@ Rules for the sections:
 - **Español**: neutral Latin-American Spanish.
 - **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
   = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
-  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  it. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
   (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
   `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
-- Useful phrases are discussion phrases ("I'd argue that…", "On the flip side…").
 
 ---
 
 ## 5. After the card (corrections and next steps)
 
-If the user sends a summary or answers (typed, dictated or transcribed from audio):
+If the user sends a summary (typed, dictated or transcribed from audio):
 
 1. Show the corrected version, upgraded to sound natural and native-like.
 2. List the mistakes and **unnatural phrasings** with short explanations.
@@ -192,21 +181,11 @@ Click 🔊 on the English side and on the Spanish side.
 | pour resources into | invest a lot in | /pɔːr rɪˈzɔːr.sɪz/ | volcar recursos en | bol-KAR rre-KUR-sos en /bolˈkaɾ reˈkuɾsos en/ |
 | feasible | possible and practical | /ˈfiː.zə.bəl/ | viable | BYA-ble /ˈbjaβle/ |
 
-## 🗣️ Discuss (out loud, 1 minute each)
-
-1. Why do you think skeptics initially dismissed SpaceX?
-2. How has reusability changed the economics of spaceflight?
-3. Some people argue that the money spent on Mars missions should be spent on problems on Earth. To what extent do you agree?
-
-💡 Useful phrases for your answer: "I'd argue that…", "On the flip side…", "It's worth bearing in mind that…"
-🇪🇸 Spanish challenge: "SpaceX was dismissed as an expensive gamble." → "SpaceX fue descartada como una apuesta costosa."
-🔊 Say it like: es-PEIS-eks FWE des-kar-TA-da KO-mo U-na a-PWES-ta kos-TO-sa
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times** (focus on stress, rhythm and linking).
 - ✍️ Write a **summary in your notebook** (4–5 sentences in English, using at least 3 items from the vocabulary table).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.

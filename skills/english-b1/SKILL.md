@@ -1,6 +1,6 @@
 ---
 name: english-b1
-description: English speaking coach for INTERMEDIATE learners (CEFR B1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in natural intermediate English, a Google Translate link (English to Spanish, with audio), key words and expressions with pronunciation, speaking questions and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for an intermediate English text or news, or writes things like "talk about SpaceX intermediate English", "fale sobre SpaceX inglês intermediário", "notícia em inglês B1", "texto em inglês nível intermediário", "english b1".
+description: English speaking coach for INTERMEDIATE learners (CEFR B1), with Spanish practice at the same time. Given a topic, a news item, a link or pasted text (e.g. "SpaceX"), writes an 80-word text in natural intermediate English, a Google Translate link (English to Spanish, with audio), key words and expressions with pronunciation and a 5x listen / 5x read / notebook-summary study routine. Use when the user asks for an intermediate English text or news, or writes things like "talk about SpaceX intermediate English", "fale sobre SpaceX inglês intermediário", "notícia em inglês B1", "texto em inglês nível intermediário", "english b1".
 argument-hint: "[topic, news, link or text]"
 ---
 
@@ -115,22 +115,12 @@ Click 🔊 on the English side and on the Spanish side.
 
 (8 items from the text: include the phrasal verbs, collocations and connectors)
 
-## 🗣️ Speak now (out loud!)
-
-1. <question about the text>
-2. <question about the text>
-3. <opinion question: "Do you think…? Why?">
-
-💡 Example answer: "<a 2-sentence B1 answer to question 3>"
-🇪🇸 Now say your answer in Spanish: "<the same example answer in Spanish>"
-🔊 Say it like: <the Spanish answer respelled in syllables, stressed syllables in capitals>
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times**.
 - ✍️ Write a **summary in your notebook** (3–4 sentences in English, in your own words).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.
 ```
@@ -140,7 +130,7 @@ Rules for the sections:
 - **Say it like (EN)**: a simple respelling (capital letters = stressed syllable) plus the IPA.
 - **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
   = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
-  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  it. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
   (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
   `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
 - **Español**: neutral Latin-American Spanish.
@@ -149,7 +139,7 @@ Rules for the sections:
 
 ## 5. After the card (corrections and next steps)
 
-If the user sends a summary or answers (typed, dictated or transcribed from audio):
+If the user sends a summary (typed, dictated or transcribed from audio):
 
 1. Show the corrected version.
 2. List up to 5 mistakes with a short explanation each (grammar, word choice, word order).
@@ -193,21 +183,11 @@ Click 🔊 on the English side and on the Spanish side.
 | cheaper | CHEE-per /ˈtʃiː.pɚ/ | más baratos | MAS ba-RA-tos /mas baˈɾatos/ |
 | engineers | en-ji-NEERZ /ˌen.dʒɪˈnɪrz/ | ingenieros | in-khe-NYE-ros /iŋxeˈnjeɾos/ |
 
-## 🗣️ Speak now (out loud!)
-
-1. What happened to most rockets before SpaceX?
-2. Why are SpaceX launches cheaper?
-3. Do you think people will live on Mars one day? Why or why not?
-
-💡 Example answer: "I think people will visit Mars, but living there will be very difficult. It is cold and there is no air to breathe."
-🇪🇸 Now say your answer in Spanish: "Creo que las personas visitarán Marte, pero vivir allí será muy difícil. Hace frío y no hay aire para respirar."
-🔊 Say it like: KRE-o ke las per-SO-nas bi-si-ta-RAN MAR-te, PE-ro bi-BIR a-YI se-RA MUY di-FI-sil. A-se FRI-o i no AI AI-re PA-ra rres-pi-RAR.
-
 ## 📝 Study routine
 
 - 🎧 Listen to the audio **5 times** (Google Translate 🔊 — English, then Spanish).
 - 📖 Read the text **out loud 5 times**.
 - ✍️ Write a **summary in your notebook** (3–4 sentences in English, in your own words).
-- 🎙️ Optional: send me your summary or your spoken answers (type or dictate) and I will correct them.
+- 🎙️ Optional: send me your summary (type or dictate) and I will correct it.
 
 ➕ Want more? Say **more words** (longer text, +40), a number like **150 words**, or **more vocabulary**.

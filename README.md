@@ -2,7 +2,7 @@
 
 AI skills to **practice speaking English** (and learn Spanish at the same time).
 Ask about any topic or news and get an 80-word text for your level (A1, B1 or C1), a Google
-Translate link with audio (English → Spanish), key words, questions to answer out loud and a
+Translate link with audio (English → Spanish), key words with pronunciation (English and Spanish) and a
 study routine.
 
 Works with Claude Code, GitHub Copilot, Gemini CLI, OpenAI Codex, and ChatGPT / any chat.
@@ -85,15 +85,6 @@ Want a longer text? Say **more words**, **150 words** or **more vocabulary**.
 > | rocket | RAH-kit /ˈrɑː.kɪt/ | cohete | ko-E-te /koˈete/ |
 > | company | KUM-pa-nee /ˈkʌm.pə.ni/ | empresa | em-PRE-sa /emˈpɾesa/ |
 > | again | a-GEN /əˈɡen/ | otra vez | O-tra BES /ˈotɾa ˈβes/ |
->
-> ## 🗣️ Speak now (out loud!)
->
-> 1. What does SpaceX make?
-> 2. What is the name of the big new rocket?
-> 3. Do you want to go to space? Why?
->
-> 🇪🇸 Now answer question 1 in Spanish: "SpaceX fabrica cohetes y naves espaciales."
-> 🔊 Say it like: es-PEIS-eks fa-BRI-ka ko-E-tes i NA-bes es-pa-SYA-les
 >
 > ## 📝 Study routine
 >
