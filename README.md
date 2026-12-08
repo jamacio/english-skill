@@ -28,7 +28,7 @@ assistant corrects them.
   - [GitHub Copilot](#github-copilot)
   - [ChatGPT](#chatgpt)
   - [Gemini](#gemini)
-  - [OpenAI Codex CLI](#openai-codex-cli)
+  - [OpenAI Codex](#openai-codex)
   - [Any other AI chat](#any-other-ai-chat)
 - [Usage](#-usage)
 - [Asking for more words](#-asking-for-more-words)
@@ -78,7 +78,8 @@ Not sure about your level? Start with **A1**. If it feels too easy, move up.
 
 Every option starts from the same three files in [`skills/`](skills/). The
 [`install.sh`](install.sh) script (macOS / Linux / WSL / Git Bash) converts them to the format
-each tool expects:
+each tool expects. **By default every install is global**: the files go to your home folder and
+the skills work in all your projects. Nothing is written into the repository.
 
 ```bash
 git clone https://github.com/jamacio/english-skill.git
@@ -86,23 +87,30 @@ cd english-skill
 ./install.sh --help
 ```
 
-| Tool | Command | Where the files go |
+| Tool | Command | Where the files go (all projects) |
 |---|---|---|
-| Claude Code | `./install.sh` | `~/.claude/skills/` (all projects) |
-| Claude Code, one project | `./install.sh claude --project` | `./.claude/skills/` |
-| GitHub Copilot (VS Code) | `./install.sh copilot` (run inside your project) | `./.github/skills/` + `./.github/prompts/` |
-| GitHub Copilot CLI | `./install.sh copilot --global` | `~/.copilot/skills/` |
+| Claude Code | `./install.sh` | `~/.claude/skills/` |
+| GitHub Copilot (VS Code and Copilot CLI) | `./install.sh copilot` | `~/.copilot/skills/` |
 | Gemini CLI | `./install.sh gemini` | `~/.gemini/commands/` |
-| Gemini CLI, one project | `./install.sh gemini --project` | `./.gemini/commands/` |
-| OpenAI Codex CLI | `./install.sh codex` | `~/.codex/skills/` |
-| ChatGPT, Gemini web, any chat | `./install.sh export` | `./english-skill-prompts/` (plain files to upload or paste) |
+| OpenAI Codex | `./install.sh codex` | `~/.agents/skills/` |
+| ChatGPT, Gemini web, any chat | `./install.sh export` | `~/english-skill-prompts/` (files to upload or paste) |
+| Everything at once | `for t in claude copilot gemini codex export; do ./install.sh $t; done` | all of the above |
 
-> When the script runs "inside your project", call it with its full path, e.g.
-> `cd ~/my-project && ~/english-skill/install.sh copilot`.
+**Only one project instead?** Add `--project` and run the script from that project's folder,
+using its full path. Supported for Claude Code (`./.claude/skills/`), Copilot
+(`./.github/skills/`) and Gemini CLI (`./.gemini/commands/`):
+
+```bash
+cd ~/my-project
+~/english-skill/install.sh copilot --project
+```
+
+The script refuses `--project` inside the `english-skill` folder itself, so the repository
+never gets copies of its own files.
 
 ### Claude Code
 
-**Option A — script:** `./install.sh` (all projects) or `./install.sh claude --project`.
+**Option A — script:** `./install.sh` (all projects) or `./install.sh claude --project` (one project).
 Commands: `/english-a1`, `/english-b1`, `/english-c1`.
 
 **Option B — manual:** copy the three folders from `skills/` to `~/.claude/skills/` or to
@@ -112,20 +120,16 @@ Restart Claude Code and type `/` to see the commands.
 
 ### GitHub Copilot
 
-**VS Code (Copilot Chat):** inside your project, run `/path/to/english-skill/install.sh copilot`.
-It creates:
+**VS Code (Copilot Chat) and Copilot CLI:** run `./install.sh copilot`. It copies the skills to
+`~/.copilot/skills/`, the personal skills folder Copilot reads in **every workspace**. Restart
+VS Code, then in Copilot Chat type `/english-a1 SpaceX`, or ask in plain words
+(`talk about SpaceX in basic English`).
 
-- `.github/prompts/english-a1.prompt.md` (and B1, C1): **prompt files**. In Copilot Chat,
-  type `/english-a1 SpaceX`.
-- `.github/skills/english-a1/SKILL.md` (and B1, C1): **agent skills**, picked automatically
-  when you ask in plain words (in VS Code versions that support agent skills).
+Manual alternative: copy the three folders from `skills/` to `~/.copilot/skills/` (all projects)
+or to `<your-project>/.github/skills/` (one project).
 
-Manual alternative: copy `skills/english-a1/SKILL.md` to
-`.github/prompts/english-a1.prompt.md` in your project.
-
-If prompt files don't show up, check that `chat.promptFiles` is enabled in VS Code settings.
-
-**Copilot CLI:** `./install.sh copilot --global` copies the skills to `~/.copilot/skills/`.
+> Copilot in VS Code also reads `~/.claude/skills/`. If you installed for Claude Code too, you
+> may see each skill twice; uninstall one of them if that bothers you.
 
 **Copilot on the web (github.com/copilot) or in Microsoft Copilot:** use
 [Any other AI chat](#any-other-ai-chat).
@@ -171,13 +175,13 @@ commands. Usage: `/english-a1 SpaceX`.
 
 1. Open **Gem manager → New Gem**.
 2. Name: `English A1 Coach`.
-3. **Instructions:** paste the full content of `english-skill-prompts/english-a1.md`
+3. **Instructions:** paste the full content of `~/english-skill-prompts/english-a1.md`
    (or attach it as a knowledge file).
 4. Save, then type your topic.
 
-### OpenAI Codex CLI
+### OpenAI Codex
 
-`./install.sh codex` copies the skills to `~/.codex/skills/`. Restart Codex and ask in plain
+`./install.sh codex` copies the skills to `~/.agents/skills/` (all projects). Restart Codex and ask in plain
 words, e.g. `talk about SpaceX in basic English`.
 
 ### Any other AI chat
@@ -384,12 +388,11 @@ Add `--uninstall` to the same command you used to install:
 | Installed with | Remove with |
 |---|---|
 | `./install.sh` | `./install.sh --uninstall` |
-| `./install.sh claude --project` | `./install.sh claude --project --uninstall` |
-| `./install.sh copilot` | `./install.sh copilot --uninstall` (inside the project) |
-| `./install.sh copilot --global` | `./install.sh copilot --global --uninstall` |
-| `./install.sh gemini [--project]` | `./install.sh gemini [--project] --uninstall` |
+| `./install.sh copilot` | `./install.sh copilot --uninstall` |
+| `./install.sh gemini` | `./install.sh gemini --uninstall` |
 | `./install.sh codex` | `./install.sh codex --uninstall` |
 | `./install.sh export` | `./install.sh export --uninstall` |
+| `… --project` | the same command with `--project --uninstall`, run in that project |
 | ChatGPT GPT / Gemini Gem | Delete the GPT or Gem |
 
 ---
