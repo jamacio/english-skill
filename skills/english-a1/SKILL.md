@@ -107,9 +107,9 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Key words
 
-| English | Say it like | Español |
-|---|---|---|
-| rocket | RAH-kit /ˈrɑː.kɪt/ | cohete |
+| English | Say it like (EN) | Español | Say it like (ES) |
+|---|---|---|---|
+| rocket | RAH-kit /ˈrɑː.kɪt/ | cohete | ko-E-te /koˈete/ |
 
 (6 words from the text: the most useful or the hardest to pronounce)
 
@@ -121,6 +121,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Example answer: "<one short A1 answer to question 1>"
 🇪🇸 Now answer question 1 in Spanish: "<the same example answer in Spanish>"
+🔊 Say it like: <the Spanish answer respelled in syllables, stressed syllables in capitals>
 
 ## 📝 Study routine
 
@@ -134,8 +135,13 @@ Click 🔊 on the English side and on the Spanish side.
 
 Rules for the sections:
 
-- **Say it like**: a simple respelling a beginner can read (capital letters = stressed
+- **Say it like (EN)**: a simple respelling a beginner can read (capital letters = stressed
   syllable) plus the IPA.
+- **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
+  = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
+  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
+  `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
 - **Español**: neutral Latin-American Spanish.
 - Questions use only words from the text.
 
@@ -175,14 +181,14 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Key words
 
-| English | Say it like | Español |
-|---|---|---|
-| rocket | RAH-kit /ˈrɑː.kɪt/ | cohete |
-| company | KUM-pa-nee /ˈkʌm.pə.ni/ | empresa |
-| space | SPAYS /speɪs/ | espacio |
-| again | a-GEN /əˈɡen/ | otra vez |
-| money | MUH-nee /ˈmʌn.i/ | dinero |
-| building | BIL-ding /ˈbɪl.dɪŋ/ | construyendo |
+| English | Say it like (EN) | Español | Say it like (ES) |
+|---|---|---|---|
+| rocket | RAH-kit /ˈrɑː.kɪt/ | cohete | ko-E-te /koˈete/ |
+| company | KUM-pa-nee /ˈkʌm.pə.ni/ | empresa | em-PRE-sa /emˈpɾesa/ |
+| space | SPAYS /speɪs/ | espacio | es-PA-syo /esˈpasjo/ |
+| again | a-GEN /əˈɡen/ | otra vez | O-tra BES /ˈotɾa ˈβes/ |
+| money | MUH-nee /ˈmʌn.i/ | dinero | di-NE-ro /diˈneɾo/ |
+| building | BIL-ding /ˈbɪl.dɪŋ/ | construyendo | kons-tru-YEN-do /konstɾuˈʝendo/ |
 
 ## 🗣️ Speak now (out loud!)
 
@@ -192,6 +198,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Example answer: "SpaceX makes rockets and spaceships."
 🇪🇸 Now answer question 1 in Spanish: "SpaceX fabrica cohetes y naves espaciales."
+🔊 Say it like: es-PEIS-eks fa-BRI-ka ko-E-tes i NA-bes es-pa-SYA-les
 
 ## 📝 Study routine
 

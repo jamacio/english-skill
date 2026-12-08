@@ -108,9 +108,9 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Advanced vocabulary
 
-| English | Meaning (simple English) | Pronunciation | Español |
-|---|---|---|---|
-| slash costs | reduce costs a lot | /slæʃ kɒsts/ | recortar costos |
+| English | Meaning (simple English) | Pronunciation (EN) | Español | Say it like (ES) |
+|---|---|---|---|---|
+| slash costs | reduce costs a lot | /slæʃ kɒsts/ | recortar costos | rre-kor-TAR KOS-tos /rekoɾˈtaɾ ˈkostos/ |
 
 (8 items from the text: strong verbs, collocations, phrasal verbs, idioms)
 
@@ -122,6 +122,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Useful phrases for your answer: "<phrase 1>", "<phrase 2>", "<phrase 3>"
 🇪🇸 Spanish challenge: <one sentence from the text to say in Spanish> → "<its Spanish translation>"
+🔊 Say it like: <the Spanish sentence respelled in syllables, stressed syllables in capitals>
 
 ## 📝 Study routine
 
@@ -136,6 +137,11 @@ Click 🔊 on the English side and on the Spanish side.
 Rules for the sections:
 
 - **Español**: neutral Latin-American Spanish.
+- **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
+  = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
+  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
+  `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
 - Useful phrases are discussion phrases ("I'd argue that…", "On the flip side…").
 
 ---
@@ -175,16 +181,16 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Advanced vocabulary
 
-| English | Meaning (simple English) | Pronunciation | Español |
-|---|---|---|---|
-| reshape an industry | change an industry completely | /ˌriːˈʃeɪp/ | transformar una industria |
-| dismissed as | said to be unimportant or silly | /dɪsˈmɪst/ | descartado como |
-| a gamble | a risky decision | /ˈɡæm.bəl/ | una apuesta arriesgada |
-| touch down | land | /tʌtʃ daʊn/ | aterrizar |
-| slash costs | reduce costs a lot | /slæʃ kɒsts/ | recortar costos drásticamente |
-| ferry | carry people regularly | /ˈfer.i/ | transportar |
-| pour resources into | invest a lot in | /pɔːr rɪˈzɔːr.sɪz/ | volcar recursos en |
-| feasible | possible and practical | /ˈfiː.zə.bəl/ | viable |
+| English | Meaning (simple English) | Pronunciation (EN) | Español | Say it like (ES) |
+|---|---|---|---|---|
+| reshape an industry | change an industry completely | /ˌriːˈʃeɪp/ | transformar una industria | trans-for-MAR U-na in-DUS-trya /tɾansfoɾˈmaɾ ˈuna inˈdustɾja/ |
+| dismissed as | said to be unimportant or silly | /dɪsˈmɪst/ | descartado como | des-kar-TA-do KO-mo /deskaɾˈtaðo ˈkomo/ |
+| a gamble | a risky decision | /ˈɡæm.bəl/ | una apuesta arriesgada | U-na a-PWES-ta a-rryes-GA-da /ˈuna aˈpwesta arjesˈɣaða/ |
+| touch down | land | /tʌtʃ daʊn/ | aterrizar | a-te-rri-SAR /ateriˈsaɾ/ |
+| slash costs | reduce costs a lot | /slæʃ kɒsts/ | recortar costos drásticamente | rre-kor-TAR KOS-tos DRAS-ti-ka-MEN-te /rekoɾˈtaɾ ˈkostos ˌdɾastikaˈmente/ |
+| ferry | carry people regularly | /ˈfer.i/ | transportar | trans-por-TAR /tɾanspoɾˈtaɾ/ |
+| pour resources into | invest a lot in | /pɔːr rɪˈzɔːr.sɪz/ | volcar recursos en | bol-KAR rre-KUR-sos en /bolˈkaɾ reˈkuɾsos en/ |
+| feasible | possible and practical | /ˈfiː.zə.bəl/ | viable | BYA-ble /ˈbjaβle/ |
 
 ## 🗣️ Discuss (out loud, 1 minute each)
 
@@ -194,6 +200,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Useful phrases for your answer: "I'd argue that…", "On the flip side…", "It's worth bearing in mind that…"
 🇪🇸 Spanish challenge: "SpaceX was dismissed as an expensive gamble." → "SpaceX fue descartada como una apuesta costosa."
+🔊 Say it like: es-PEIS-eks FWE des-kar-TA-da KO-mo U-na a-PWES-ta kos-TO-sa
 
 ## 📝 Study routine
 

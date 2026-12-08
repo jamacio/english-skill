@@ -109,9 +109,9 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Key words & expressions
 
-| English | Say it like | Español |
-|---|---|---|
-| throw away | THROH a-WAY /θroʊ əˈweɪ/ | tirar / desechar |
+| English | Say it like (EN) | Español | Say it like (ES) |
+|---|---|---|---|
+| throw away | THROH a-WAY /θroʊ əˈweɪ/ | tirar | ti-RAR /tiˈɾaɾ/ |
 
 (8 items from the text: include the phrasal verbs, collocations and connectors)
 
@@ -123,6 +123,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Example answer: "<a 2-sentence B1 answer to question 3>"
 🇪🇸 Now say your answer in Spanish: "<the same example answer in Spanish>"
+🔊 Say it like: <the Spanish answer respelled in syllables, stressed syllables in capitals>
 
 ## 📝 Study routine
 
@@ -136,7 +137,12 @@ Click 🔊 on the English side and on the Spanish side.
 
 Rules for the sections:
 
-- **Say it like**: a simple respelling (capital letters = stressed syllable) plus the IPA.
+- **Say it like (EN)**: a simple respelling (capital letters = stressed syllable) plus the IPA.
+- **Say it like (ES)**: the same idea for the Spanish word or phrase: syllables, capital letters
+  = stressed syllable, plus the IPA. The learner does **not** speak Spanish yet, so always include
+  it, also for the Spanish sentences. Spell the key sounds like this: `j` / `ge` / `gi` → `kh`
+  (strong, from the throat), `ll` / `y` → `y`, `ce` / `ci` / `z` → `s`, `h` → silent,
+  `rr` and a first `r` → `rr` (rolled), `v` → `b`, `ñ` → `ny`, `qu` → `k`.
 - **Español**: neutral Latin-American Spanish.
 
 ---
@@ -176,16 +182,16 @@ Click 🔊 on the English side and on the Spanish side.
 
 ## 🗝️ Key words & expressions
 
-| English | Say it like | Español |
-|---|---|---|
-| founded | FOWN-did /ˈfaʊn.dɪd/ | fundada |
-| thrown away | THROHN a-WAY /θroʊn əˈweɪ/ | desechados |
-| a single flight | a SING-gul FLITE /ə ˈsɪŋ.ɡəl flaɪt/ | un solo vuelo |
-| however | how-EV-er /haʊˈev.ɚ/ | sin embargo |
-| reused | ree-YOOZD /ˌriːˈjuːzd/ | reutilizado |
-| launches | LAWN-chiz /ˈlɔːn.tʃɪz/ | lanzamientos |
-| cheaper | CHEE-per /ˈtʃiː.pɚ/ | más baratos |
-| engineers | en-ji-NEERZ /ˌen.dʒɪˈnɪrz/ | ingenieros |
+| English | Say it like (EN) | Español | Say it like (ES) |
+|---|---|---|---|
+| founded | FOWN-did /ˈfaʊn.dɪd/ | fundada | fun-DA-da /funˈdaða/ |
+| thrown away | THROHN a-WAY /θroʊn əˈweɪ/ | desechados | de-se-CHA-dos /deseˈtʃaðos/ |
+| a single flight | a SING-gul FLITE /ə ˈsɪŋ.ɡəl flaɪt/ | un solo vuelo | un SO-lo BWE-lo /un ˈsolo ˈβwelo/ |
+| however | how-EV-er /haʊˈev.ɚ/ | sin embargo | sin em-BAR-go /sin emˈbaɾɣo/ |
+| reused | ree-YOOZD /ˌriːˈjuːzd/ | reutilizado | rre-u-ti-li-SA-do /reutiliˈsaðo/ |
+| launches | LAWN-chiz /ˈlɔːn.tʃɪz/ | lanzamientos | lan-sa-MYEN-tos /lansaˈmjentos/ |
+| cheaper | CHEE-per /ˈtʃiː.pɚ/ | más baratos | MAS ba-RA-tos /mas baˈɾatos/ |
+| engineers | en-ji-NEERZ /ˌen.dʒɪˈnɪrz/ | ingenieros | in-khe-NYE-ros /iŋxeˈnjeɾos/ |
 
 ## 🗣️ Speak now (out loud!)
 
@@ -195,6 +201,7 @@ Click 🔊 on the English side and on the Spanish side.
 
 💡 Example answer: "I think people will visit Mars, but living there will be very difficult. It is cold and there is no air to breathe."
 🇪🇸 Now say your answer in Spanish: "Creo que las personas visitarán Marte, pero vivir allí será muy difícil. Hace frío y no hay aire para respirar."
+🔊 Say it like: KRE-o ke las per-SO-nas bi-si-ta-RAN MAR-te, PE-ro bi-BIR a-YI se-RA MUY di-FI-sil. A-se FRI-o i no AI AI-re PA-ra rres-pi-RAR.
 
 ## 📝 Study routine
 

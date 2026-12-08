@@ -80,17 +80,20 @@ Want a longer text? Say **more words**, **150 words** or **more vocabulary**.
 >
 > ## 🗝️ Key words
 >
-> | English | Say it like | Español |
-> |---|---|---|
-> | rocket | RAH-kit /ˈrɑː.kɪt/ | cohete |
-> | company | KUM-pa-nee /ˈkʌm.pə.ni/ | empresa |
-> | again | a-GEN /əˈɡen/ | otra vez |
+> | English | Say it like (EN) | Español | Say it like (ES) |
+> |---|---|---|---|
+> | rocket | RAH-kit /ˈrɑː.kɪt/ | cohete | ko-E-te /koˈete/ |
+> | company | KUM-pa-nee /ˈkʌm.pə.ni/ | empresa | em-PRE-sa /emˈpɾesa/ |
+> | again | a-GEN /əˈɡen/ | otra vez | O-tra BES /ˈotɾa ˈβes/ |
 >
 > ## 🗣️ Speak now (out loud!)
 >
 > 1. What does SpaceX make?
 > 2. What is the name of the big new rocket?
 > 3. Do you want to go to space? Why?
+>
+> 🇪🇸 Now answer question 1 in Spanish: "SpaceX fabrica cohetes y naves espaciales."
+> 🔊 Say it like: es-PEIS-eks fa-BRI-ka ko-E-tes i NA-bes es-pa-SYA-les
 >
 > ## 📝 Study routine
 >
